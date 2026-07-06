@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Offers & Coupons | Veloce Car Rental</title>
+  <meta name="description" content="View our special rental car discount packages. Get corporate rates, weekend getaways, student promos, and long-term rental rates.">
+  
+  <!-- FontAwesome & CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+  
+  <style>
+    /* Offers Page Specific Styling */
+    .offers-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .offer-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background-color: var(--bg-card);
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition-normal);
+    }
+    
+    .offer-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary);
+    }
+    
+    .offer-banner {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+      color: var(--text-white);
+      padding: 30px;
+      position: relative;
+    }
+    
+    .offer-banner.weekend {
+      background: linear-gradient(135deg, #7c2d12 0%, #ca8a04 100%);
+    }
+    
+    .offer-banner.student {
+      background: linear-gradient(135deg, #065f46 0%, #10b981 100%);
+    }
+    
+    .offer-banner.corp {
+      background: linear-gradient(135deg, #4c1d95 0%, #8b5cf6 100%);
+    }
+    
+    .offer-discount {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    
+    .offer-body {
+      padding: 30px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .offer-code-box {
+      border: 2px dashed var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--bg-secondary);
+    }
+    
+    .offer-code {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+      color: var(--text-primary);
+    }
+    
+    @media (max-width: 768px) {
+      .offers-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="header-logo">
+        <i class="fas fa-car-side"></i> VELOCE<span>.</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="cars.html" class="nav-link">Cars</a>
+        <a href="offers.html" class="nav-link">Offers</a>
+        <a href="booking.html" class="nav-link">Booking</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <div class="hamburger" id="nav-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB / HERO -->
+  <section class="section" style="padding: 120px 0 40px; background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);">
+    <div class="container">
+      <div class="section-header" style="text-align: left; margin-bottom: 0;">
+        <span class="hero-subtitle" style="margin-bottom: 8px;">Promotions</span>
+        <h1 style="font-size: 2.5rem; margin-bottom: 8px;">Special Rental Offers</h1>
+        <p style="margin: 0; max-width: 100%;">Save big on your next journey. Browse our specialized coupons for students, weekends, corporate accounts, or first-time renters.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS LIST -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="offers-grid">
+        
+        <!-- Offer 1 -->
+        <div class="offer-card reveal">
+          <div class="offer-banner">
+            <span class="offer-discount">Save 10%</span>
+            <h2 style="color: var(--text-white); font-size: 1.6rem; margin-bottom: 8px;">First Time Renter</h2>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Welcome to Veloce! Enjoy a special introductory discount on your first vehicle reservation.</p>
+          </div>
+          <div class="offer-body">
+            <p>Apply coupon code at booking checkout to enjoy premium luxury car renting for less. Valid on any category, including sports performance vehicles.</p>
+            <div class="offer-code-box">
+              <div>
+                <span style="font-size: 0.75rem; color: var(--text-muted); display: block; text-transform: uppercase; font-weight: 600;">Promo Code</span>
+                <span class="offer-code">WELCOME10</span>
+              </div>
+              <button class="btn btn-outline btn-sm copy-promo-btn" data-code="WELCOME10"><i class="far fa-copy"></i> Copy</button>
+            </div>
+            <a href="booking.html" class="btn btn-primary" style="margin-top: auto; width: 100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Offer 2 -->
+        <div class="offer-card reveal">
+          <div class="offer-banner weekend">
+            <span class="offer-discount">Save 20%</span>
+            <h2 style="color: var(--text-white); font-size: 1.6rem; margin-bottom: 8px;">Weekend Escape</h2>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Plan your weekend getaway in style. Get special rates for Friday to Sunday hires.</p>
+          </div>
+          <div class="offer-body">
+            <p>Cruising the coast or climbing the mountains? Grab an SUV or sports car and cruise into your weekend with 20% off. Minimum 2 days rental.</p>
+            <div class="offer-code-box">
+              <div>
+                <span style="font-size: 0.75rem; color: var(--text-muted); display: block; text-transform: uppercase; font-weight: 600;">Promo Code</span>
+                <span class="offer-code">WEEKEND20</span>
+              </div>
+              <button class="btn btn-outline btn-sm copy-promo-btn" data-code="WEEKEND20"><i class="far fa-copy"></i> Copy</button>
+            </div>
+            <a href="booking.html" class="btn btn-primary" style="margin-top: auto; width: 100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Offer 3 -->
+        <div class="offer-card reveal">
+          <div class="offer-banner student">
+            <span class="offer-discount">Save 15%</span>
+            <h2 style="color: var(--text-white); font-size: 1.6rem; margin-bottom: 8px;">Student Discount</h2>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Active college ID? Save money on reliable road trips, campus moves, or weekend getaways.</p>
+          </div>
+          <div class="offer-body">
+            <p>We make mobility affordable for students. Rent sedans, hatchbacks, or electric cars with simplified requirements. (Must present student card at pickup).</p>
+            <div class="offer-code-box">
+              <div>
+                <span style="font-size: 0.75rem; color: var(--text-muted); display: block; text-transform: uppercase; font-weight: 600;">Promo Code</span>
+                <span class="offer-code">STUDENT15</span>
+              </div>
+              <button class="btn btn-outline btn-sm copy-promo-btn" data-code="STUDENT15"><i class="far fa-copy"></i> Copy</button>
+            </div>
+            <a href="booking.html" class="btn btn-primary" style="margin-top: auto; width: 100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Offer 4 -->
+        <div class="offer-card reveal">
+          <div class="offer-banner corp">
+            <span class="offer-discount">Save 25%</span>
+            <h2 style="color: var(--text-white); font-size: 1.6rem; margin-bottom: 8px;">Corporate Account</h2>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Exclusive rates for verified business partners, client meetings, or staff travels.</p>
+          </div>
+          <div class="offer-body">
+            <p>Streamline corporate travel budgets with our elite luxury fleet. Includes dedicated account managers, flexible invoices, and free cancellation plans.</p>
+            <div class="offer-code-box">
+              <div>
+                <span style="font-size: 0.75rem; color: var(--text-muted); display: block; text-transform: uppercase; font-weight: 600;">Promo Code</span>
+                <span class="offer-code">CORP25</span>
+              </div>
+              <button class="btn btn-outline btn-sm copy-promo-btn" data-code="CORP25"><i class="far fa-copy"></i> Copy</button>
+            </div>
+            <a href="booking.html" class="btn btn-primary" style="margin-top: auto; width: 100%;">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#" id="back-to-top" aria-label="Scroll back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+          <p>Redefining car rentals worldwide. Experience professional hospitality, fully insured premier vehicles, and frictionless digital checkouts.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="cars.html">Our Fleet</a></li>
+            <li><a href="offers.html">Deals & Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Luxury Rentals</a></li>
+            <li><a href="#">SUV Rentals</a></li>
+            <li><a href="#">Electric Fleet</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Popular Vehicles</h4>
+          <ul>
+            <li><a href="cars.html">Tesla Model S</a></li>
+            <li><a href="cars.html">Porsche 911</a></li>
+            <li><a href="cars.html">Mustang GT</a></li>
+            <li><a href="cars.html">Jeep Wrangler</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Veloce Car Rentals. All rights reserved.</p>
+        <p>
+          <a href="#" style="margin-right: 15px;">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CORE SCRIPT -->
+  <script src="../script.js"></script>
+</body>
+</html>

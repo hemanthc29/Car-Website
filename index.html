@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veloce | Premium Car Rental & Luxury Vehicles</title>
+  <meta name="description" content="Rent premium cars, SUVs, sedans, and luxury electric vehicles at affordable daily rates. Online booking, 24/7 support, and free cancellations.">
+  
+  <!-- FontAwesome & CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <i class="fas fa-car-side"></i> VELOCE<span>.</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="pages/cars.html" class="nav-link">Cars</a>
+        <a href="pages/offers.html" class="nav-link">Offers</a>
+        <a href="pages/booking.html" class="nav-link">Booking</a>
+        <a href="pages/about.html" class="nav-link">About</a>
+        <a href="pages/contact.html" class="nav-link">Contact</a>
+        <a href="pages/faq.html" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+        <a href="pages/booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <div class="hamburger" id="nav-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="hero-subtitle">Premium Car Rental Experience</span>
+        <h1 class="hero-title">Drive the Future of <span>Luxury</span> & Comfort</h1>
+        <p class="hero-description">Experience unmatched style and performance. Choose from our curated collection of electric, hybrid, SUVs, and elite sports cars for your next journey.</p>
+        
+        <div class="hero-ctas">
+          <a href="pages/cars.html" class="btn btn-accent"><i class="fas fa-search"></i> Browse Fleet</a>
+          <a href="pages/about.html" class="btn btn-outline">Learn More</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <h3>150+</h3>
+            <p>Premium Vehicles</p>
+          </div>
+          <div class="hero-stat-item">
+            <h3>50k+</h3>
+            <p>Happy Journeys</p>
+          </div>
+          <div class="hero-stat-item">
+            <h3>15+</h3>
+            <p>Branch Locations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=800&q=80" alt="Porsche 911 Luxury Sports Car" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); border: 4px solid rgba(255, 255, 255, 0.1);">
+    </div>
+  </section>
+
+  <!-- QUICK SEARCH OVERLAY -->
+  <div class="container quick-search reveal-zoom">
+    <form class="glass search-box" id="hero-search-form">
+      <div class="search-field">
+        <label for="home-brand-select">Brand</label>
+        <div class="search-input-wrapper">
+          <i class="fas fa-flag"></i>
+          <select id="home-brand-select">
+            <option value="All">All Brands</option>
+            <option value="Tesla">Tesla</option>
+            <option value="Jeep">Jeep</option>
+            <option value="Ford">Ford</option>
+            <option value="Honda">Honda</option>
+            <option value="Toyota">Toyota</option>
+            <option value="Porsche">Porsche</option>
+          </select>
+        </div>
+      </div>
+      <div class="search-field">
+        <label for="home-category-select">Category</label>
+        <div class="search-input-wrapper">
+          <i class="fas fa-th-list"></i>
+          <select id="home-category-select">
+            <option value="All">All Categories</option>
+            <option value="SUV">SUV</option>
+            <option value="Sedan">Sedan</option>
+            <option value="Hatchback">Hatchback</option>
+            <option value="Luxury">Luxury</option>
+            <option value="Sports">Sports</option>
+            <option value="Electric">Electric</option>
+          </select>
+        </div>
+      </div>
+      <div class="search-field">
+        <label for="home-pickup-date">Pick-up Date</label>
+        <div class="search-input-wrapper">
+          <i class="fas fa-calendar-alt"></i>
+          <input type="date" id="home-pickup-date">
+        </div>
+      </div>
+      <div class="search-field">
+        <label for="home-return-date">Return Date</label>
+        <div class="search-input-wrapper">
+          <i class="fas fa-calendar-check"></i>
+          <input type="date" id="home-return-date">
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary" style="height: 48px; width: 100%;">
+        <i class="fas fa-arrow-right"></i> Search
+      </button>
+    </form>
+  </div>
+
+  <!-- FEATURED VEHICLES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Our Featured Fleet</h2>
+        <p>Explore some of our most requested premium and sports vehicles available for immediate reservation.</p>
+      </div>
+
+      <!-- Rendered dynamically via javascript -->
+      <div class="grid grid-3" id="featured-cars-grid">
+        <!-- JS inserts featured car cards here -->
+      </div>
+      
+      <div style="text-align: center; margin-top: 50px;" class="reveal">
+        <a href="pages/cars.html" class="btn btn-outline">Explore All Fleet <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Why Rent With Veloce?</h2>
+        <p>We combine high-performance vehicles with seamless rentals to give you the ultimate driving experience.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="card why-card reveal">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h3>Affordable Prices</h3>
+          <p>Transparent rates with no hidden fees. Guaranteeing the best price-to-quality ratios.</p>
+        </div>
+        <div class="card why-card reveal">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Round-the-clock emergency support and live helpdesk assistance wherever you travel.</p>
+        </div>
+        <div class="card why-card reveal">
+          <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Fully Insured</h3>
+          <p>Comprehensive collision coverage, liability shields, and roadside waivers included.</p>
+        </div>
+        <div class="card why-card reveal">
+          <div class="why-icon"><i class="fas fa-car-battery"></i></div>
+          <h3>Premium Cars</h3>
+          <p>Strictly inspected vehicles maintained to high luxury, tech, and safety standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIAL PROMO BANNER -->
+  <section class="section" style="background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%); color: var(--text-white); position: relative; overflow: hidden;">
+    <div class="container" style="position: relative; z-index: 2;">
+      <div class="grid grid-2 align-center">
+        <div class="reveal">
+          <span class="badge badge-warning" style="margin-bottom: 15px;">Limited Time Offer</span>
+          <h2 style="color: var(--text-white); font-size: 2.5rem; margin-bottom: 16px;">Get 20% Off This Weekend!</h2>
+          <p style="color: #94a3b8; font-size: 1.1rem; margin-bottom: 30px;">Escape the city and cruise in comfort. Apply coupon code at checkout to claim premium savings on any sports or SUV vehicle.</p>
+          <div class="d-flex align-center gap-3">
+            <div style="background-color: rgba(255,255,255,0.08); border: 1px dashed rgba(255,255,255,0.2); padding: 12px 24px; border-radius: var(--radius-md); font-family: var(--font-heading); font-weight: 700; font-size: 1.2rem; letter-spacing: 1px;">
+              WEEKEND20
+            </div>
+            <a href="pages/booking.html" class="btn btn-accent">Book with Promo</a>
+          </div>
+        </div>
+        <div class="reveal-zoom" style="display: flex; justify-content: center;">
+          <img src="assets/images/cars/mustang.svg" alt="Yellow Sports Car Mustang GT" style="max-height: 180px; transform: scaleX(-1);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>What Our Customers Say</h2>
+        <p>Read detailed reviews from corporate executives, travel enthusiasts, and families who rely on our fleet.</p>
+      </div>
+
+      <div class="review-slider-container reveal">
+        <div class="review-slider">
+          <!-- Review 1 -->
+          <div class="card review-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p>"The Porsche 911 was in absolute pristine condition. Booking was incredibly fast, taking less than 2 minutes online. Veloce represents real luxury car renting."</p>
+            <div class="review-user">
+              <img src="assets/images/customers/customer-1.svg" alt="Sarah Jenkins">
+              <div class="review-user-info">
+                <h4>Sarah Jenkins</h4>
+                <div class="car-rating"><i class="fas fa-star"></i> 5.0</div>
+                <span>Rented Porsche 911</span>
+              </div>
+            </div>
+          </div>
+          <!-- Review 2 -->
+          <div class="card review-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p>"Veloce's electric vehicle fleet is incredible. Rented the Tesla Model S for a week. Super clean, fully loaded Autopilot, and charging was simple and free."</p>
+            <div class="review-user">
+              <img src="assets/images/customers/customer-2.svg" alt="Marcus Vane">
+              <div class="review-user-info">
+                <h4>Marcus Vane</h4>
+                <div class="car-rating"><i class="fas fa-star"></i> 4.9</div>
+                <span>Rented Tesla Model S</span>
+              </div>
+            </div>
+          </div>
+          <!-- Review 3 -->
+          <div class="card review-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p>"Outstanding service. Our family needed a Jeep for our mountain cabin vacation. The Wrangler handled perfectly and the staff was extremely friendly."</p>
+            <div class="review-user">
+              <img src="assets/images/customers/customer-3.svg" alt="David Lee">
+              <div class="review-user-info">
+                <h4>David Lee</h4>
+                <div class="car-rating"><i class="fas fa-star"></i> 4.8</div>
+                <span>Rented Jeep Wrangler</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAR DETAIL MODAL (SHARED OVERLAY) -->
+  <div class="modal" id="car-detail-modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeCarDetailModal()"><i class="fas fa-times"></i></button>
+      <div class="detail-grid">
+        <div class="detail-gallery">
+          <!-- JS inserts gallery here -->
+        </div>
+        <div class="detail-info">
+          <!-- JS inserts specs here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#" id="back-to-top" aria-label="Scroll back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+          <p>Redefining car rentals worldwide. Experience professional hospitality, fully insured premier vehicles, and frictionless digital checkouts.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/cars.html">Our Fleet</a></li>
+            <li><a href="pages/offers.html">Deals & Offers</a></li>
+            <li><a href="pages/about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Luxury Rentals</a></li>
+            <li><a href="#">SUV Rentals</a></li>
+            <li><a href="#">Electric Fleet</a></li>
+            <li><a href="pages/faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Popular Vehicles</h4>
+          <ul>
+            <li><a href="pages/cars.html">Tesla Model S</a></li>
+            <li><a href="pages/cars.html">Porsche 911</a></li>
+            <li><a href="pages/cars.html">Mustang GT</a></li>
+            <li><a href="pages/cars.html">Jeep Wrangler</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Veloce Car Rentals. All rights reserved.</p>
+        <p>
+          <a href="#" style="margin-right: 15px;">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CORE SCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>

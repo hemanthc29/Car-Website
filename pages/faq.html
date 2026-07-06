@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions | Veloce Car Rental</title>
+  <meta name="description" content="Find answers to common questions about document requirements, booking cancellations, payments, insurance coverage, and rental policies.">
+  
+  <!-- FontAwesome & CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+  
+  <style>
+    /* FAQ Page Specific Styles */
+    .faq-search-container {
+      max-width: 600px;
+      margin: 0 auto 40px;
+      position: relative;
+    }
+    
+    .faq-search-container input {
+      width: 100%;
+      padding: 16px 20px 16px 52px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      font-weight: 500;
+      box-shadow: var(--shadow-sm);
+      outline: none;
+      transition: all var(--transition-fast);
+    }
+    
+    .faq-search-container input:focus {
+      border-color: var(--border-focus);
+      box-shadow: var(--shadow-md);
+    }
+    
+    .faq-search-container i {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="header-logo">
+        <i class="fas fa-car-side"></i> VELOCE<span>.</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="cars.html" class="nav-link">Cars</a>
+        <a href="offers.html" class="nav-link">Offers</a>
+        <a href="booking.html" class="nav-link">Booking</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <div class="hamburger" id="nav-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB / HERO -->
+  <section class="section" style="padding: 120px 0 40px; background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);">
+    <div class="container">
+      <div class="section-header" style="text-align: left; margin-bottom: 0;">
+        <span class="hero-subtitle" style="margin-bottom: 8px;">Helpdesk</span>
+        <h1 style="font-size: 2.5rem; margin-bottom: 8px;">Frequently Asked Questions</h1>
+        <p style="margin: 0; max-width: 100%;">Find quick answers regarding rental guidelines, documents needed, insurance coverage, and vehicle returns.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SEARCH & ACCORDION -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <!-- FAQ SEARCH -->
+      <div class="faq-search-container reveal">
+        <i class="fas fa-search"></i>
+        <input type="text" id="faq-search" placeholder="Type keywords (e.g. 'fuel', 'cancel', 'payment')...">
+      </div>
+
+      <!-- FAQ ACCORDION -->
+      <div class="faq-accordion reveal">
+        
+        <!-- Question 1 -->
+        <div class="faq-item active">
+          <button class="faq-trigger">
+            How do I rent a car?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-content">
+            <p>Renting a car with Veloce is simple! Browse our fleet on the <a href="cars.html" style="color: var(--primary); font-weight: 600;">Cars Listings page</a>, pick a car to review specifications, and click "Rent Now." Fill out customer details, pick-up/return locations, and select your dates. Once confirmed, you will receive an invoice with a booking reference code.</p>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            What documents are required at pickup?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-content">
+            <p>At the time of pick-up, you will need to present: (1) A valid driver's license held for at least 1 year, (2) A credit card in the driver's name, and (3) A valid passport or government-issued national ID card. International renters may require an International Driving Permit (IDP) depending on the license language.</p>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            Can I cancel or modify my booking?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-content">
+            <p>Yes, Veloce offers free cancellation up to 24 hours before your scheduled pick-up time. Cancellations made within 24 hours of pick-up may incur a one-day rental fee. You can modify your reservation details (vehicle choice, dates, or locations) by emailing our booking desk at <a href="mailto:book@veloce.com" style="color: var(--primary); font-weight: 600;">book@veloce.com</a>.</p>
+          </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            Is fuel included in the price?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-content">
+            <p>No, fuel is not included in the standard daily rental rate. Veloce operates on a "Full-to-Full" fuel policy. Your vehicle will be handed over with a full tank of fuel, and you should return it full. If returned with less than a full tank, refuelling service charges + fuel cost will be billed at dropoff.</p>
+          </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            What payment methods are accepted?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-content">
+            <p>We accept major credit cards (Visa, MasterCard, American Express, and Discover) for booking holds and security deposits. Digital wallets (Apple Pay, Google Pay) and debit cards are accepted for final checkout settlements at the counter upon vehicle return.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FAQ CALL OUT BANNER -->
+      <div class="card reveal-zoom" style="max-width: 800px; margin: 60px auto 0; padding: 40px; text-align: center; border: 1px solid var(--border-color); background: radial-gradient(circle, var(--accent-light) 0%, transparent 100%);">
+        <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Still have questions?</h3>
+        <p style="color: var(--text-muted); margin-bottom: 24px; max-width: 500px; margin-inline: auto;">Our customer support team is available 24/7 to resolve complex policy queries, corporate setups, or insurance questions.</p>
+        <a href="contact.html" class="btn btn-primary">Contact Support Desk</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#" id="back-to-top" aria-label="Scroll back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+          <p>Redefining car rentals worldwide. Experience professional hospitality, fully insured premier vehicles, and frictionless digital checkouts.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="cars.html">Our Fleet</a></li>
+            <li><a href="offers.html">Deals & Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Luxury Rentals</a></li>
+            <li><a href="#">SUV Rentals</a></li>
+            <li><a href="#">Electric Fleet</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Popular Vehicles</h4>
+          <ul>
+            <li><a href="cars.html">Tesla Model S</a></li>
+            <li><a href="cars.html">Porsche 911</a></li>
+            <li><a href="cars.html">Mustang GT</a></li>
+            <li><a href="cars.html">Jeep Wrangler</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Veloce Car Rentals. All rights reserved.</p>
+        <p>
+          <a href="#" style="margin-right: 15px;">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CORE SCRIPT -->
+  <script src="../script.js"></script>
+</body>
+</html>

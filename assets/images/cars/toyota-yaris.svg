@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="windowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="wheelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#475569;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Shadow under the car -->
+  <ellipse cx="250" cy="205" rx="180" ry="11" fill="#000000" opacity="0.3" filter="blur(4px)" />
+
+  <!-- Car Roof & Windows (Compact/Rounded Hatchback) -->
+  <path d="M 120 155 Q 165 90 270 90 L 335 110 L 365 155 Z" fill="url(#windowGrad)" />
+  <path d="M 170 102 L 235 102 L 235 150 L 140 150 Z" fill="#38bdf8" opacity="0.25" />
+  <path d="M 245 102 L 305 102 L 335 150 L 245 150 Z" fill="#38bdf8" opacity="0.25" />
+  <line x1="240" y1="90" x2="240" y2="155" stroke="#0f172a" stroke-width="4" />
+
+  <!-- Main Body Shape (Compact Hatchback curve at the rear) -->
+  <path d="M 80 170 Q 80 142 105 140 Q 125 140 135 145 Q 230 135 320 142 L 355 142 Q 395 145 405 158 Q 420 168 415 183 Q 408 198 385 198 L 360 198 Q 340 168 310 168 Q 280 168 260 198 L 180 198 Q 160 168 130 168 Q 100 168 80 198 Z" fill="url(#bodyGrad)" />
+
+  <!-- Headlight (Front) -->
+  <path d="M 405 163 L 390 167 L 393 174 Q 407 172 410 165 Z" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1" />
+  <!-- Taillight (Rear) -->
+  <path d="M 80 170 Q 85 160 95 162 L 92 170 Z" fill="#ef4444" />
+
+  <!-- Door handles -->
+  <path d="M 175 160 L 195 160" stroke="#f1f5f9" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 255 160 L 275 160" stroke="#f1f5f9" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Wheels -->
+  <!-- Wheel 1 (Rear) -->
+  <circle cx="130" cy="195" r="28" fill="url(#wheelGrad)" stroke="#1e293b" stroke-width="3" />
+  <circle cx="130" cy="195" r="18" fill="#d1d5db" />
+  <circle cx="130" cy="195" r="6" fill="#1e293b" />
+  <!-- Wheel 2 (Front) -->
+  <circle cx="310" cy="195" r="28" fill="url(#wheelGrad)" stroke="#1e293b" stroke-width="3" />
+  <circle cx="310" cy="195" r="18" fill="#d1d5db" />
+  <circle cx="310" cy="195" r="6" fill="#1e293b" />
+</svg>

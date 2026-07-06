@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Rental Car | Veloce Car Rental</title>
+  <meta name="description" content="Securely book your premium vehicle. Instantly calculate daily rate subtotals, CDW insurances, promo code discounts, and finalize checkout.">
+  
+  <!-- FontAwesome & CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="header-logo">
+        <i class="fas fa-car-side"></i> VELOCE<span>.</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="cars.html" class="nav-link">Cars</a>
+        <a href="offers.html" class="nav-link">Offers</a>
+        <a href="booking.html" class="nav-link">Booking</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <div class="hamburger" id="nav-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB / HERO -->
+  <section class="section" style="padding: 120px 0 40px; background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);">
+    <div class="container">
+      <div class="section-header" style="text-align: left; margin-bottom: 0;">
+        <span class="hero-subtitle" style="margin-bottom: 8px;">Reservation</span>
+        <h1 style="font-size: 2.5rem; margin-bottom: 8px;">Book Your Vehicle</h1>
+        <p style="margin: 0; max-width: 100%;">Complete the form below to lock in pricing. Adjust dates or select coverage options to see immediate pricing updates in real-time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN BOOKING PAGE GRID -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="booking-grid">
+        
+        <!-- BOOKING FORM -->
+        <main class="booking-form-box reveal">
+          <h2 class="form-title"><i class="fas fa-file-invoice"></i> Rental Details</h2>
+          <form id="booking-form">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="cust-name">Full Name *</label>
+                <input type="text" id="cust-name" required placeholder="Enter your full name">
+              </div>
+              <div class="form-group">
+                <label for="cust-email">Email Address *</label>
+                <input type="email" id="cust-email" required placeholder="name@example.com">
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="cust-phone">Phone Number *</label>
+                <input type="tel" id="cust-phone" required placeholder="e.g. +1 555-0199" pattern="[+]?[0-9\s\-()]{7,15}">
+              </div>
+              <div class="form-group">
+                <label for="pickup-location">Pick-up Branch *</label>
+                <select id="pickup-location" required>
+                  <option value="" disabled selected>Select pick-up location</option>
+                  <option value="Downtown NYC">Downtown NYC HQ (Broadway)</option>
+                  <option value="LAX Terminal">LAX Airport Terminal 4</option>
+                  <option value="SFO International">SFO Airport Terminal G</option>
+                  <option value="Chicago Loop">Chicago Loop (Madison St)</option>
+                  <option value="Miami Beach">Miami Beach (Ocean Drive)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="pickup-date">Pick-up Date *</label>
+                <input type="date" id="pickup-date" required>
+              </div>
+              <div class="form-group">
+                <label for="pickup-time">Pick-up Time *</label>
+                <input type="time" id="pickup-time" required value="10:00">
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="return-date">Return Date *</label>
+                <input type="date" id="return-date" required>
+              </div>
+              <div class="form-group">
+                <label for="return-time">Return Time *</label>
+                <input type="time" id="return-time" required value="10:00">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-car-select">Select Vehicle *</label>
+              <select id="booking-car-select" required>
+                <option value="" disabled selected>Choose from our available fleet</option>
+                <option value="1">Tesla Model S (Electric) - $150/day</option>
+                <option value="2">Jeep Wrangler Rubicon (SUV) - $120/day</option>
+                <option value="3">Ford Mustang GT (Sports) - $180/day</option>
+                <option value="4">Honda Civic Sedan (Sedan) - $60/day</option>
+                <option value="5">Toyota Yaris Hatchback (Hatchback) - $45/day</option>
+                <option value="6">Porsche 911 Carrera (Luxury) - $280/day</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="flex-direction: row; align-items: center; gap: 10px; margin-top: 10px;">
+              <input type="checkbox" id="add-insurance" style="width: auto; cursor: pointer;">
+              <label for="add-insurance" style="cursor: pointer; font-weight: 500;">
+                Add Collision Damage Waiver (CDW) Insurance (+$15 / day)
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label for="additional-reqs">Additional Requests (Optional)</label>
+              <textarea id="additional-reqs" rows="4" placeholder="Child seat, GPS preferences, mileage requirements, etc."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 10px;">
+              Confirm Rental Reservation <i class="fas fa-check"></i>
+            </button>
+          </form>
+        </main>
+
+        <!-- PRICING CALCULATOR SIDEBAR -->
+        <aside class="calc-sidebar reveal">
+          <div class="card calc-box">
+            <h3 class="calc-header"><i class="fas fa-calculator"></i> Price Breakdown</h3>
+            
+            <div id="calc-wrapper">
+              <!-- JS fills out real-time calculations here -->
+            </div>
+
+            <!-- PROMO CODES -->
+            <div style="border-top: 1px solid var(--border-color); padding-top: 20px; margin-top: 20px;">
+              <label for="promo-code" style="font-size: 0.85rem; font-weight: 600; color: var(--text-primary);">Have a Promo Code?</label>
+              <div class="promo-input-group">
+                <input type="text" id="promo-code" placeholder="Enter coupon code" style="padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background-color: var(--bg-primary); text-transform: uppercase;">
+                <button type="button" class="btn btn-outline" id="apply-promo-btn" style="padding: 10px 16px;">Apply</button>
+              </div>
+              <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 6px;">Try <strong>WEEKEND20</strong> or <strong>WELCOME10</strong>.</p>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS CONFIRMATION MODAL -->
+  <div class="modal" id="booking-confirm-modal">
+    <div class="modal-content" style="max-width: 500px;">
+      <!-- JS populates confirmation details here -->
+    </div>
+  </div>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#" id="back-to-top" aria-label="Scroll back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+          <p>Redefining car rentals worldwide. Experience professional hospitality, fully insured premier vehicles, and frictionless digital checkouts.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="cars.html">Our Fleet</a></li>
+            <li><a href="offers.html">Deals & Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Luxury Rentals</a></li>
+            <li><a href="#">SUV Rentals</a></li>
+            <li><a href="#">Electric Fleet</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Popular Vehicles</h4>
+          <ul>
+            <li><a href="cars.html">Tesla Model S</a></li>
+            <li><a href="cars.html">Porsche 911</a></li>
+            <li><a href="cars.html">Mustang GT</a></li>
+            <li><a href="cars.html">Jeep Wrangler</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Veloce Car Rentals. All rights reserved.</p>
+        <p>
+          <a href="#" style="margin-right: 15px;">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CORE SCRIPT -->
+  <script src="../script.js"></script>
+</body>
+</html>

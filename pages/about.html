@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Veloce Car Rental</title>
+  <meta name="description" content="Discover Veloce's story, rental principles, and office locations. Browse our corporate milestones and interactive map branch list.">
+  
+  <!-- FontAwesome & CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="header-logo">
+        <i class="fas fa-car-side"></i> VELOCE<span>.</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="cars.html" class="nav-link">Cars</a>
+        <a href="offers.html" class="nav-link">Offers</a>
+        <a href="booking.html" class="nav-link">Booking</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <div class="hamburger" id="nav-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB / HERO -->
+  <section class="section" style="padding: 120px 0 40px; background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);">
+    <div class="container">
+      <div class="section-header" style="text-align: left; margin-bottom: 0;">
+        <span class="hero-subtitle" style="margin-bottom: 8px;">Our Company</span>
+        <h1 style="font-size: 2.5rem; margin-bottom: 8px;">Who We Are</h1>
+        <p style="margin: 0; max-width: 100%;">Delivering high-fidelity vehicle rentals since 2018. Learn about our core principles, service milestones, and national pick-up stations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & STATS -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="grid grid-2 align-center reveal">
+        <div>
+          <h2 style="font-size: 2rem; margin-bottom: 16px;">Redefining the Luxury Car Rental Standard</h2>
+          <p style="margin-bottom: 16px;">Veloce was founded with a single mission: to remove the friction from renting high-performance vehicles. We believe that booking a luxury sports car, an electric vehicle, or a rugged family SUV should be as simple as pressing a button.</p>
+          <p style="margin-bottom: 24px;">Our commitment to transparent pricing, fully insured vehicles, and 24/7 client roadside support ensures that you can focus on the destination, while we take care of the drive.</p>
+          <a href="cars.html" class="btn btn-primary">Browse Fleet</a>
+        </div>
+        <div style="background: radial-gradient(circle, var(--primary-light) 0%, transparent 80%); padding: 40px; border-radius: var(--radius-lg); border: 1px solid var(--border-color); display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; text-align: center;">
+          <div style="background-color: var(--bg-card); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i class="fas fa-car" style="font-size: 2rem; color: var(--primary); margin-bottom: 10px;"></i>
+            <h3 style="font-size: 1.8rem;">150+</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Elite Vehicles</p>
+          </div>
+          <div style="background-color: var(--bg-card); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i class="fas fa-users" style="font-size: 2rem; color: var(--accent); margin-bottom: 10px;"></i>
+            <h3 style="font-size: 1.8rem;">50k+</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Happy Clients</p>
+          </div>
+          <div style="background-color: var(--bg-card); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i class="fas fa-map-marked-alt" style="font-size: 2rem; color: var(--success); margin-bottom: 10px;"></i>
+            <h3 style="font-size: 1.8rem;">15+</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">City Branches</p>
+          </div>
+          <div style="background-color: var(--bg-card); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i class="fas fa-star" style="font-size: 2rem; color: var(--warning); margin-bottom: 10px;"></i>
+            <h3 style="font-size: 1.8rem;">4.8</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Client Score</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE BRANCH LOCATIONS -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Our Pickup Branches</h2>
+        <p>Select any office location below to update the interactive navigation map and view specific opening hours.</p>
+      </div>
+
+      <div class="branch-grid reveal">
+        
+        <!-- BRANCH CARDS -->
+        <div style="display: flex; flex-direction: column; gap: 16px; max-height: 450px; overflow-y: auto; padding-right: 10px;">
+          <!-- Branch 1 (NY) -->
+          <div class="branch-card active" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.4267499757656!2d-73.98731968459384!3d40.75549207932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259005f7789a7%3A0x6b44a7ca3cf1ef90!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus">
+            <h3 style="font-size: 1.1rem; color: var(--primary);"><i class="fas fa-map-marker-alt"></i> New York City HQ</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">1500 Broadway, Times Square, NY 10036</p>
+            <p style="font-size: 0.85rem;"><strong>Hours:</strong> 08:00 AM - 10:00 PM</p>
+            <p style="font-size: 0.85rem;"><strong>Phone:</strong> +1 (212) 555-0144</p>
+          </div>
+
+          <!-- Branch 2 (LAX) -->
+          <div class="branch-card" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.871109015093!2d-118.41162468478985!3d33.94158888063546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2b0d213b28fb5%3A0x77a87b5769bf7f44!2sLos%20Angeles%20International%20Airport!5e0!3m2!1sen!2sus!4v1680000000001!5m2!1sen!2sus">
+            <h3 style="font-size: 1.1rem; color: var(--primary);"><i class="fas fa-map-marker-alt"></i> Los Angeles Branch</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">LAX Airport Terminal 4, Los Angeles, CA 90045</p>
+            <p style="font-size: 0.85rem;"><strong>Hours:</strong> 24/7 Roadside & Pick-up</p>
+            <p style="font-size: 0.85rem;"><strong>Phone:</strong> +1 (310) 555-0182</p>
+          </div>
+
+          <!-- Branch 3 (SFO) -->
+          <div class="branch-card" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3161.4243575971485!2d-122.38799498468758!3d37.62131287978644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f778c55555555%3A0x2f10d4c82c3c6f2a!2sSan%20Francisco%20International%20Airport!5e0!3m2!1sen!2sus!4v1680000000002!5m2!1sen!2sus">
+            <h3 style="font-size: 1.1rem; color: var(--primary);"><i class="fas fa-map-marker-alt"></i> San Francisco Station</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">SFO Airport Terminal G, San Francisco, CA 94128</p>
+            <p style="font-size: 0.85rem;"><strong>Hours:</strong> 06:00 AM - Midnight</p>
+            <p style="font-size: 0.85rem;"><strong>Phone:</strong> +1 (415) 555-0199</p>
+          </div>
+
+          <!-- Branch 4 (Chicago) -->
+          <div class="branch-card" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.3644078864703!2d-87.62979818455856!3d41.881831879221814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cbc55555555%3A0x6b8eb6a7c36a445d!2sThe%20Chicago%20Loop!5e0!3m2!1sen!2sus!4v1680000000003!5m2!1sen!2sus">
+            <h3 style="font-size: 1.1rem; color: var(--primary);"><i class="fas fa-map-marker-alt"></i> Chicago Loop Branch</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">200 N LaSalle St, Loop, Chicago, IL 60601</p>
+            <p style="font-size: 0.85rem;"><strong>Hours:</strong> 08:00 AM - 08:00 PM</p>
+            <p style="font-size: 0.85rem;"><strong>Phone:</strong> +1 (312) 555-0137</p>
+          </div>
+
+          <!-- Branch 5 (Miami) -->
+          <div class="branch-card" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3590.2238477759885!2d-80.13004548497677!3d25.782544283626248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b48b78998d3d%3A0xbc4e7ff5de51c78!2sMiami%20Beach!5e0!3m2!1sen!2sus!4v1680000000004!5m2!1sen!2sus">
+            <h3 style="font-size: 1.1rem; color: var(--primary);"><i class="fas fa-map-marker-alt"></i> Miami Beach Office</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">740 Ocean Drive, Miami Beach, FL 33139</p>
+            <p style="font-size: 0.85rem;"><strong>Hours:</strong> 09:00 AM - 11:00 PM</p>
+            <p style="font-size: 0.85rem;"><strong>Phone:</strong> +1 (305) 555-0155</p>
+          </div>
+        </div>
+
+        <!-- MAP CONTAINER -->
+        <div class="branch-map" id="branch-map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.4267499757656!2d-73.98731968459384!3d40.75549207932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259005f7789a7%3A0x6b44a7ca3cf1ef90!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#" id="back-to-top" aria-label="Scroll back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-car-side"></i> VELOCE<span>.</span></div>
+          <p>Redefining car rentals worldwide. Experience professional hospitality, fully insured premier vehicles, and frictionless digital checkouts.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="cars.html">Our Fleet</a></li>
+            <li><a href="offers.html">Deals & Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Luxury Rentals</a></li>
+            <li><a href="#">SUV Rentals</a></li>
+            <li><a href="#">Electric Fleet</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Popular Vehicles</h4>
+          <ul>
+            <li><a href="cars.html">Tesla Model S</a></li>
+            <li><a href="cars.html">Porsche 911</a></li>
+            <li><a href="cars.html">Mustang GT</a></li>
+            <li><a href="cars.html">Jeep Wrangler</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Veloce Car Rentals. All rights reserved.</p>
+        <p>
+          <a href="#" style="margin-right: 15px;">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CORE SCRIPT -->
+  <script src="../script.js"></script>
+</body>
+</html>
